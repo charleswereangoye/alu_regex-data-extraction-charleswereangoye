@@ -1,0 +1,46 @@
+Emails:
+charleswereangoye@gmail.com
+konanjean@gmail.com
+eric.waswa@google.co.uk
+erin.wambui@apple.co.uk
+invalid_email@com
+
+URLs:
+https://www.google.com
+https://www.youtube.com
+https://subdomain.example.org/page
+ftp://notavalidurl.com
+
+Phone Numbers:
+(123) 456-7890
+123-456-7890
+123.456.7890
+123456
+
+Credit Cards:
+1234 5678 9012 3456
+1234-5678-9012-3456
+1111-2222
+
+Time:
+14:30
+13:00
+2:30 PM
+8:30 
+25:61
+
+HTML Tags:
+<p>
+<div class="example">
+<img src="image.jpg" alt="description">
+NotATag
+
+Hashtags:
+#example
+#ThisIsAHashtag
+Invalid#Hashtag
+
+Currency:
+$19.99
+$1,234.56
+19.99USD
