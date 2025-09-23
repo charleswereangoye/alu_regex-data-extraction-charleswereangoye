@@ -42,6 +42,7 @@ Displays only valid entries based on regex patterns
 
 
 ##Project Structure
+
 ├── regex_extractor.py  # Main Python script
 ├── data.txt         # File containing raw data
 └── README.md        # Documentation
