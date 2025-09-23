@@ -1,4 +1,5 @@
 ##Regex Data Extraction System
+
 This project is a simple Command Line Interface (CLI) application built in Python that extracts valid data entries from a text file (data.txt) using regular expressions (regex).
 It helps validate and filter data such as emails, phone numbers, URLs, hashtags, credit card numbers, and more.
 
